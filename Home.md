@@ -3,7 +3,7 @@
 
 
 
-|SL.no|name|roll.on|branch|hobbiss|address|photo|
+|SL.no|name|roll.on|branch|hobbies|address|photo|
 |-----|----|-------|------|-------|-------|-----|
 |1|Preetam Belagavi|112|Civil engineering|traveling|Basava Circle bailhongal|
 ![IMG-20221211-WA0000](https://user-images.githubusercontent.com/120019158/206952576-e880f60a-edc4-4f7f-af58-fcbff1afea12.jpg)|
