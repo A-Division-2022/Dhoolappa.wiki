@@ -6,3 +6,5 @@
 |-----|---------|-------|-------------------------------|
 |1|what is the your budget|less than 3000|constraints|
 |2| how much volume it should be|1ft×1ft|constraints|
+|3|what size of cared sheet it cut|inter size|constraints|
+|4|which type of machine you need|automatic|objective|
