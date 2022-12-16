@@ -10,4 +10,4 @@
 |2|Dhoolappa|103|Chemical engineering|Gaming|Alli Oni Teradal|
 ![IMG_20221211_212656](https://user-images.githubusercontent.com/120019158/206952697-8ea45c7b-25af-4cb2-9584-fd3f2a0a5734.jpg)|
 |3|Anupama Lad|102|Mechanical engineering|Traveling|khanapur|
-![IMG-20221212-WA0000](https://user-images.githubusercontent.com/120019158/206952853-d9c985b8-d4af-442b-8f65-e5984f30b6d4.jpg
+![IMG-20221212-WA0000](https://user-images.githubusercontent.com/120019158/208041200-d2f054cf-fc9d-47b9-9d2b-31278558546a.jpg)|
