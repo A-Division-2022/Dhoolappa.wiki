@@ -21,4 +21,6 @@
 |Total score| |41|-26|-16|0|
 
 
-## 4.4 Functional Clustering
+## 4.3 concept selection
+### concept 1
+![IMG_20221227_173255](https://user-images.githubusercontent.com/120019158/209677383-3c6b6fc6-6d3b-40e8-9417-e916868dd377.jpg)
